@@ -1,54 +1,6 @@
 {
-    "updatedAt": "2026-11-29T16:01:53.934584+00:00",
+    "updatedAt": "2026-11-30T19:58:39.108054+00:00",
     "events": [
-        {
-            "name": "OZJUEGOS VGC Challenge Noviembre",
-            "date": "2026-11-29T11:00:00Z",
-            "game": "vg",
-            "type": "Challenge",
-            "store": "DRACARYS JUEGOS",
-            "address": "13 P.\u00ba DE FUENTE LUCHA, ALCOBENDAS, MD 28100, ES"
-        },
-        {
-            "name": "League - PADIS",
-            "date": "2026-11-29T15:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "PADIS",
-            "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
-        },
-        {
-            "name": "League - UNIVERSE TCG - SEGOVIA",
-            "date": "2026-11-29T15:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "UNIVERSE TCG - SEGOVIA",
-            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-        },
-        {
-            "name": "League - LA GUARIDA",
-            "date": "2026-11-29T16:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "LA GUARIDA",
-            "address": "C. DE RUFINO BLANCO, 9, A, 19002 GUADALAJARA, SPAIN"
-        },
-        {
-            "name": "League - DIOSES DEL CART\u00d3N",
-            "date": "2026-11-29T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "DIOSES DEL CART\u00d3N",
-            "address": "C. MONTEMAR, 1, 19001 GUADALAJARA, SPAIN"
-        },
-        {
-            "name": "Miceliga delta J2",
-            "date": "2026-11-29T17:00:00Z",
-            "game": "tcg",
-            "type": "Friendly Tournament",
-            "store": "MICELION GAMES",
-            "address": "AV. DEL MEDITERR\u00c1NEO, 8, RETIRO, 28007 MADRID, SPAIN"
-        },
         {
             "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
             "date": "2026-11-30T16:00:00Z",
@@ -216,6 +168,14 @@
             "type": "League",
             "store": "GENERACI\u00d3N X TOLEDO",
             "address": "6 TR.\u00aa URUGUAY, TOLEDO, CM 45004, ES"
+        },
+        {
+            "name": "League - EGO LUDO",
+            "date": "2026-12-03T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
             "name": "League - HOBBYSHOP WARGAMES",
@@ -722,6 +682,14 @@
             "address": "6 TR.\u00aa URUGUAY, TOLEDO, CM 45004, ES"
         },
         {
+            "name": "League - EGO LUDO",
+            "date": "2026-12-10T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
+        },
+        {
             "name": "League - SOMOSJUEGOS",
             "date": "2026-12-10T16:00:00Z",
             "game": "tcg",
@@ -768,6 +736,14 @@
             "type": "League",
             "store": "PANDA GAMES",
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "League Challenge - Metropolis Center December",
+            "date": "2026-12-10T17:00:00Z",
+            "game": "tcg",
+            "type": "Challenge",
+            "store": "METROPOLIS CENTER",
+            "address": "22 C. DE ANDR\u00c9S MELLADO CALLE ANDR\u00c9S MELLADO N\u00ba 22 LOCAL, MADRID, MD 28015, ES"
         },
         {
             "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
@@ -938,14 +914,6 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
-            "name": "Tsuki Center Challenge",
-            "date": "2026-12-12T17:00:00Z",
-            "game": "tcg",
-            "type": "Challenge",
-            "store": "TSUKI CENTER",
-            "address": "C. CARABA\u00d1A, 11, 28806 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
-        },
-        {
             "name": "League - KINGDOM WARGAMES",
             "date": "2026-12-13T09:00:00Z",
             "game": "tcg",
@@ -1016,6 +984,14 @@
             "type": "League",
             "store": "DIOSES DEL CART\u00d3N",
             "address": "C. MONTEMAR, 1, 19001 GUADALAJARA, SPAIN"
+        },
+        {
+            "name": "Tsuki Center Challenge",
+            "date": "2026-12-13T17:00:00Z",
+            "game": "tcg",
+            "type": "Challenge",
+            "store": "TSUKI CENTER",
+            "address": "C. CARABA\u00d1A, 11, 28806 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
             "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
@@ -1170,6 +1146,14 @@
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
         },
         {
+            "name": "League - EGO LUDO",
+            "date": "2026-12-17T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
+        },
+        {
             "name": "League - GENERACI\u00d3N X TOLEDO",
             "date": "2026-12-17T16:00:00Z",
             "game": "tcg",
@@ -1232,14 +1216,6 @@
             "type": "League",
             "store": "PANDA GAMES",
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
-        },
-        {
-            "name": "League Challenge - Metropolis Center December",
-            "date": "2026-12-17T17:00:00Z",
-            "game": "tcg",
-            "type": "Challenge",
-            "store": "METROPOLIS CENTER",
-            "address": "22 C. DE ANDR\u00c9S MELLADO CALLE ANDR\u00c9S MELLADO N\u00ba 22 LOCAL, MADRID, MD 28015, ES"
         },
         {
             "name": "METROLIGA - 4ta JORNADA",
@@ -1368,6 +1344,14 @@
             "type": "League",
             "store": "EGO LUDO",
             "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
+        },
+        {
+            "name": "LEAGUE CHALLENGE DICIEMBRE",
+            "date": "2026-12-19T11:00:00Z",
+            "game": "tcg",
+            "type": "Challenge",
+            "store": "JUPITER JUEGOS MADRID NORTE",
+            "address": "2 AV. DEL DR. SEVERO OCHOA MARQUES DE LA VALDAVIA 95, ALCOBENDAS, MD 28100, ES"
         },
         {
             "name": "DESAFIO LIGA DICIEMBRE",
@@ -1640,6 +1624,14 @@
             "type": "League",
             "store": "GENERACI\u00d3N X TOLEDO",
             "address": "6 TR.\u00aa URUGUAY, TOLEDO, CM 45004, ES"
+        },
+        {
+            "name": "League - EGO LUDO",
+            "date": "2026-12-24T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -2034,6 +2026,14 @@
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
         },
         {
+            "name": "League - EGO LUDO",
+            "date": "2026-12-31T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
+        },
+        {
             "name": "League - GENERACI\u00d3N X TOLEDO",
             "date": "2026-12-31T16:00:00Z",
             "game": "tcg",
@@ -2408,6 +2408,14 @@
             "type": "League",
             "store": "SOMOSJUEGOS",
             "address": "CALLE MAR DE BERING 2, C. DE LA LIBERACI\u00d3N, 1, HORTALEZA, 28033 MADRID, SPAIN"
+        },
+        {
+            "name": "League - EGO LUDO",
+            "date": "2027-01-07T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "EGO LUDO",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -4832,6 +4840,62 @@
             "type": "League",
             "store": "UNIVERSE TCG - SEGOVIA",
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+        },
+        {
+            "name": "League - UNIVERSE TCG - SEGOVIA",
+            "date": "2027-02-28T09:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "UNIVERSE TCG - SEGOVIA",
+            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+        },
+        {
+            "name": "League - KINGDOM WARGAMES",
+            "date": "2027-02-28T09:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "KINGDOM WARGAMES",
+            "address": "12 BIS, C. ARROYO DE LA ELIPA, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - MADAKIBA",
+            "date": "2027-02-28T09:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "MADAKIBA",
+            "address": "C. AFRODITA, 5, LOCAL 7, 28342 VALDEMORO, MADRID, SPAIN"
+        },
+        {
+            "name": "League - METROPOLIS CENTER",
+            "date": "2027-02-28T10:15:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "METROPOLIS CENTER",
+            "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
+        },
+        {
+            "name": "League - UNIVERSE TCG - SEGOVIA",
+            "date": "2027-02-28T15:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "UNIVERSE TCG - SEGOVIA",
+            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+        },
+        {
+            "name": "League - PADIS",
+            "date": "2027-02-28T15:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "PADIS",
+            "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
+        },
+        {
+            "name": "League - DIOSES DEL CART\u00d3N",
+            "date": "2027-02-28T16:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "DIOSES DEL CART\u00d3N",
+            "address": "C. MONTEMAR, 1, 19001 GUADALAJARA, SPAIN"
         }
     ]
 }

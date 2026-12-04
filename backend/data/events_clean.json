@@ -1,109 +1,5 @@
 [
     {
-        "name": "League - TEMPEST STORE SL",
-        "date": "2026-12-03T11:45:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "TEMPEST STORE SL",
-        "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
-    },
-    {
-        "name": "League - SOMOSJUEGOS",
-        "date": "2026-12-03T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "SOMOSJUEGOS",
-        "address": "CALLE MAR DE BERING 2, C. DE LA LIBERACI\u00d3N, 1, HORTALEZA, 28033 MADRID, SPAIN"
-    },
-    {
-        "name": "League - GENERACI\u00d3N X TOLEDO",
-        "date": "2026-12-03T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "GENERACI\u00d3N X TOLEDO",
-        "address": "6 TR.\u00aa URUGUAY, TOLEDO, CM 45004, ES"
-    },
-    {
-        "name": "League - EGO LUDO",
-        "date": "2026-12-03T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "EGO LUDO",
-        "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
-    },
-    {
-        "name": "League - HOBBYSHOP WARGAMES",
-        "date": "2026-12-03T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "HOBBYSHOP WARGAMES",
-        "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
-    },
-    {
-        "name": "League - EL TURNO EXTRA",
-        "date": "2026-12-03T16:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "EL TURNO EXTRA",
-        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
-    },
-    {
-        "name": "League - DARK RITUAL TCG",
-        "date": "2026-12-03T16:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "DARK RITUAL TCG",
-        "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
-    },
-    {
-        "name": "League - UNIVERSE TCG - SEGOVIA",
-        "date": "2026-12-03T16:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "UNIVERSE TCG - SEGOVIA",
-        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-    },
-    {
-        "name": "League - METROPOLIS CENTER",
-        "date": "2026-12-03T16:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "METROPOLIS CENTER",
-        "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
-    },
-    {
-        "name": "League - PANDA GAMES",
-        "date": "2026-12-03T17:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "PANDA GAMES",
-        "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
-    },
-    {
-        "name": "POK\u00c9MON CHAMPIONS VGC | JUEVES \u2013 EL TURNO EXTRA",
-        "date": "2026-12-03T17:30:00Z",
-        "game": "vg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-    },
-    {
-        "name": "Torneo Jueves 3 Diciembre",
-        "date": "2026-12-03T17:30:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "METROPOLIS CENTER",
-        "address": "22 C. DE ANDR\u00c9S MELLADO CALLE ANDR\u00c9S MELLADO N\u00ba 22 LOCAL, MADRID, MD 28015, ES"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
-        "date": "2026-12-03T17:30:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-    },
-    {
         "name": "League - PADIS",
         "date": "2026-12-04T16:00:00Z",
         "game": "tcg",
@@ -136,6 +32,14 @@
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-04T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - TCG BOX",
         "date": "2026-12-04T17:00:00Z",
         "game": "tcg",
@@ -158,6 +62,14 @@
         "type": "Challenge",
         "store": "TOPDECK",
         "address": "17 CALLE DEL CARDENAL SIL\u00cdCEO, MADRID, MD 28002, ES"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-04T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "LUDOTECA MALDITA: Viernes de Pok\u00e9mones",
@@ -198,6 +110,14 @@
         "type": "League",
         "store": "LA FORJA DE TCG",
         "address": "C. DE EULALIA GIL, 19, CARABANCHEL, 28025 MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-05T10:00:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -488,6 +408,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-09T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - PADIS",
         "date": "2026-12-09T16:30:00Z",
         "game": "tcg",
@@ -534,6 +462,14 @@
         "type": "League",
         "store": "JUPITER MADRID NORTE",
         "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-09T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "Miercoles de Cartones en Ludoteca Maldita",
@@ -664,6 +600,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-11T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - LUDOTECA MALDITA",
         "date": "2026-12-11T16:30:00Z",
         "game": "tcg",
@@ -680,6 +624,14 @@
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
     },
     {
+        "name": "[2027] VG League Challenge Diciembre",
+        "date": "2026-12-11T16:30:00Z",
+        "game": "vg",
+        "type": "Challenge",
+        "store": "PADIS STORE",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
+    },
+    {
         "name": "League - TCG BOX",
         "date": "2026-12-11T17:00:00Z",
         "game": "tcg",
@@ -694,6 +646,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-11T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -1008,6 +968,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-16T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - TCG & SPORTS CARDS",
         "date": "2026-12-16T16:30:00Z",
         "game": "tcg",
@@ -1046,6 +1014,14 @@
         "type": "League",
         "store": "GLADIUS GAMES",
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-16T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "TCG CHALLENGE Noviembre LUDOTECA MALDITA",
@@ -1168,6 +1144,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-18T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - GLADIUS GAMES",
         "date": "2026-12-18T16:30:00Z",
         "game": "tcg",
@@ -1198,6 +1182,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-18T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -1246,14 +1238,6 @@
         "type": "Challenge",
         "store": "ALCALA COMICS",
         "address": "C. RDA. ANCHA, 19, 28805 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2026-12-19T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -1310,6 +1294,14 @@
         "type": "League",
         "store": "UNIVERSE TCG - SEGOVIA",
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "SimonV Tcg League Challenge",
+        "date": "2026-12-19T17:30:00Z",
+        "game": "tcg",
+        "type": "Challenge",
+        "store": "SIMONV TCG STORE",
+        "address": "C. DE MADRID, 18, 28912 LEGAN\u00c9S, MADRID, SPAIN"
     },
     {
         "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -1496,6 +1488,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-23T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - TOPDECK",
         "date": "2026-12-23T16:45:00Z",
         "game": "tcg",
@@ -1526,6 +1526,14 @@
         "type": "League",
         "store": "LUDOTECA MALDITA",
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-23T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - TEMPEST STORE SL",
@@ -1678,14 +1686,6 @@
         "type": "League",
         "store": "OZ JUEGOS",
         "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2026-12-26T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -1920,6 +1920,14 @@
         "address": "C. NARV\u00c1EZ, 4, 28342 VALDEMORO, MADRID, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2026-12-30T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - TOPDECK",
         "date": "2026-12-30T16:45:00Z",
         "game": "tcg",
@@ -1950,6 +1958,14 @@
         "type": "League",
         "store": "LUDOTECA MALDITA",
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2026-12-30T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - TEMPEST STORE SL",
@@ -2432,6 +2448,14 @@
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-08T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - UNIVERSE TCG - SEGOVIA",
         "date": "2027-01-08T16:30:00Z",
         "game": "tcg",
@@ -2446,6 +2470,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-08T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -2470,14 +2502,6 @@
         "type": "League",
         "store": "OZ JUEGOS",
         "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2027-01-09T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -2664,6 +2688,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-13T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - TOPDECK",
         "date": "2027-01-13T16:45:00Z",
         "game": "tcg",
@@ -2694,6 +2726,14 @@
         "type": "League",
         "store": "GLADIUS GAMES",
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-13T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - TEMPEST STORE SL",
@@ -2784,12 +2824,28 @@
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-15T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - GLADIUS GAMES",
         "date": "2027-01-15T16:30:00Z",
         "game": "tcg",
         "type": "League",
         "store": "GLADIUS GAMES",
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
+    },
+    {
+        "name": "[2027] VG League Challenge Enero",
+        "date": "2027-01-15T16:30:00Z",
+        "game": "vg",
+        "type": "Challenge",
+        "store": "PADIS STORE",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
     },
     {
         "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -2806,6 +2862,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-15T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -2838,14 +2902,6 @@
         "type": "Cup",
         "store": "GLADIUS GAMES",
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2027-01-16T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -3016,6 +3072,14 @@
         "address": "10 C. PARQUE BUJARUELO, ALCORC\u00d3N, MD 28924, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-20T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - UNIVERSE TCG - SEGOVIA",
         "date": "2027-01-20T16:30:00Z",
         "game": "tcg",
@@ -3062,6 +3126,14 @@
         "type": "League",
         "store": "GLADIUS GAMES",
         "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-20T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - TEMPEST STORE SL",
@@ -3160,6 +3232,14 @@
         "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-22T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - GLADIUS GAMES",
         "date": "2027-01-22T16:30:00Z",
         "game": "tcg",
@@ -3174,6 +3254,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-22T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -3376,6 +3464,14 @@
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-27T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - PADIS",
         "date": "2027-01-27T16:30:00Z",
         "game": "tcg",
@@ -3414,6 +3510,14 @@
         "type": "League",
         "store": "JUPITER MADRID NORTE",
         "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-27T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - TEMPEST STORE SL",
@@ -3496,6 +3600,14 @@
         "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
     },
     {
+        "name": "League - EL TURNO EXTRA",
+        "date": "2027-01-29T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "EL TURNO EXTRA",
+        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
+    },
+    {
         "name": "League - LUDOTECA MALDITA",
         "date": "2027-01-29T16:30:00Z",
         "game": "tcg",
@@ -3526,6 +3638,14 @@
         "type": "League",
         "store": "ISEKAI",
         "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+    },
+    {
+        "name": "Jornada navide\u00f1a casual",
+        "date": "2027-01-29T17:30:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "EL TURNO EXTRA",
+        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EL TURNO EXTRA",
@@ -3886,14 +4006,6 @@
         "type": "League",
         "store": "OZ JUEGOS",
         "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2027-02-06T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -4280,6 +4392,14 @@
         "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
     },
     {
+        "name": "[2027] VG League Cup Febrero",
+        "date": "2027-02-14T11:00:00Z",
+        "game": "vg",
+        "type": "Cup",
+        "store": "PADIS STORE",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
+    },
+    {
         "name": "League - UNIVERSE TCG - SEGOVIA",
         "date": "2027-02-14T15:00:00Z",
         "game": "tcg",
@@ -4302,6 +4422,14 @@
         "type": "League",
         "store": "DIOSES DEL CART\u00d3N",
         "address": "C. MONTEMAR, 1, 19001 GUADALAJARA, SPAIN"
+    },
+    {
+        "name": "[2027] VG League Challenge Febrero",
+        "date": "2027-02-14T16:30:00Z",
+        "game": "vg",
+        "type": "Challenge",
+        "store": "PADIS STORE",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
     },
     {
         "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -4510,14 +4638,6 @@
         "type": "League",
         "store": "OZ JUEGOS",
         "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-    },
-    {
-        "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
-        "date": "2027-02-20T10:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "EL TURNO EXTRA",
-        "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
     },
     {
         "name": "League - EGO LUDO",
@@ -4926,5 +5046,93 @@
         "type": "League",
         "store": "UNIVERSE TCG - SEGOVIA",
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
+        "date": "2027-03-03T16:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "J\u00daPITER JUEGOS ALCORC\u00d3N",
+        "address": "10 C. PARQUE BUJARUELO, ALCORC\u00d3N, MD 28924, ES"
+    },
+    {
+        "name": "League - PADIS",
+        "date": "2027-03-03T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "PADIS",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
+    },
+    {
+        "name": "League - TCG & SPORTS CARDS",
+        "date": "2027-03-03T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "TCG & SPORTS CARDS",
+        "address": "C. NARV\u00c1EZ, 4, 28342 VALDEMORO, MADRID, SPAIN"
+    },
+    {
+        "name": "League - UNIVERSE TCG - SEGOVIA",
+        "date": "2027-03-03T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "UNIVERSE TCG - SEGOVIA",
+        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "League - JUPITER MADRID NORTE",
+        "date": "2027-03-03T17:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "JUPITER MADRID NORTE",
+        "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
+    },
+    {
+        "name": "League - TEMPEST STORE SL",
+        "date": "2027-03-04T11:45:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "TEMPEST STORE SL",
+        "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+    },
+    {
+        "name": "League - HOBBYSHOP WARGAMES",
+        "date": "2027-03-04T16:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "HOBBYSHOP WARGAMES",
+        "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+    },
+    {
+        "name": "League - SOMOSJUEGOS",
+        "date": "2027-03-04T16:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "SOMOSJUEGOS",
+        "address": "CALLE MAR DE BERING 2, C. DE LA LIBERACI\u00d3N, 1, HORTALEZA, 28033 MADRID, SPAIN"
+    },
+    {
+        "name": "League - UNIVERSE TCG - SEGOVIA",
+        "date": "2027-03-04T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "UNIVERSE TCG - SEGOVIA",
+        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "League - METROPOLIS CENTER",
+        "date": "2027-03-04T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "METROPOLIS CENTER",
+        "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
+    },
+    {
+        "name": "League - DARK RITUAL TCG",
+        "date": "2027-03-04T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "DARK RITUAL TCG",
+        "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
     }
 ]

@@ -1,59 +1,11 @@
 [
     {
-        "name": "League - EL TURNO EXTRA",
-        "date": "2026-12-12T09:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "EL TURNO EXTRA",
-        "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
-    },
-    {
-        "name": "League - UNIVERSE TCG - SEGOVIA",
-        "date": "2026-12-12T09:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "UNIVERSE TCG - SEGOVIA",
-        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-    },
-    {
-        "name": "League - LA FORJA DE TCG",
-        "date": "2026-12-12T09:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "LA FORJA DE TCG",
-        "address": "C. DE EULALIA GIL, 19, CARABANCHEL, 28025 MADRID, SPAIN"
-    },
-    {
-        "name": "League - OZ JUEGOS",
-        "date": "2026-12-12T09:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "OZ JUEGOS",
-        "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-    },
-    {
-        "name": "League - EGO LUDO",
-        "date": "2026-12-12T10:15:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "EGO LUDO",
-        "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
-    },
-    {
         "name": "League Challenge Diciembre - El Turno Extra",
         "date": "2026-12-12T10:30:00Z",
         "game": "tcg",
         "type": "Challenge",
         "store": "EL TURNO EXTRA",
         "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-    },
-    {
-        "name": "Cup Diciembre TopDeck",
-        "date": "2026-12-12T10:30:00Z",
-        "game": "tcg",
-        "type": "Cup",
-        "store": "TOP DECK",
-        "address": "CALLE DEL CARDENAL SIL\u00cdCEO, 17, CHAMART\u00cdN, 28002 MADRID, SPAIN"
     },
     {
         "name": "TCG Box: Desaf\u00edo de Liga Diciembre",
@@ -64,22 +16,6 @@
         "address": "C. ALCAL\u00c1, 454, BAJO DERECHA, SAN BLAS-CANILLEJAS, 28027 MADRID, SPAIN"
     },
     {
-        "name": "LUDOTECA MALDITA: Challenge VGC Diciembre",
-        "date": "2026-12-12T10:30:00Z",
-        "game": "vg",
-        "type": "Challenge",
-        "store": "LUDOTECA MALDITA",
-        "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
-    },
-    {
-        "name": "TORNEO POK\u00c9MON TCG \u2013 S\u00c1BADO 12 DE DICIEMBRE",
-        "date": "2026-12-12T12:00:00Z",
-        "game": "tcg",
-        "type": "Friendly Tournament",
-        "store": "COLLECTORAGE",
-        "address": "C. DE HERNANI, 19, TETU\u00c1N, 28020 MADRID, SPAIN"
-    },
-    {
         "name": "League - OZ JUEGOS",
         "date": "2026-12-12T15:30:00Z",
         "game": "tcg",
@@ -88,52 +24,28 @@
         "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
     },
     {
-        "name": "League - TCG & SPORTS CARDS",
-        "date": "2026-12-12T16:00:00Z",
+        "name": "121226",
+        "date": "2026-12-12T17:00:00Z",
         "game": "tcg",
-        "type": "League",
-        "store": "TCG & SPORTS CARDS",
-        "address": "C. NARV\u00c1EZ, 4, 28342 VALDEMORO, MADRID, SPAIN"
+        "type": "Friendly Tournament",
+        "store": "JUPITER JUEGOS MADRID NORTE",
+        "address": "2 AV. DEL DR. SEVERO OCHOA MARQUES DE LA VALDAVIA 95, ALCOBENDAS, MD 28100, ES"
     },
     {
-        "name": "League - JUPITER MADRID NORTE",
-        "date": "2026-12-12T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "JUPITER MADRID NORTE",
-        "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
-    },
-    {
-        "name": "League - LA FORJA DE TCG",
-        "date": "2026-12-12T16:00:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "LA FORJA DE TCG",
-        "address": "C. DE EULALIA GIL, 19, CARABANCHEL, 28025 MADRID, SPAIN"
-    },
-    {
-        "name": "Challenge top deck",
-        "date": "2026-12-12T16:00:00Z",
-        "game": "tcg",
-        "type": "Challenge",
-        "store": "TOP DECK",
-        "address": "CALLE DEL CARDENAL SIL\u00cdCEO, 17, CHAMART\u00cdN, 28002 MADRID, SPAIN"
-    },
-    {
-        "name": "League - UNIVERSE TCG - SEGOVIA",
-        "date": "2026-12-12T16:30:00Z",
-        "game": "tcg",
-        "type": "League",
-        "store": "UNIVERSE TCG - SEGOVIA",
-        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-    },
-    {
-        "name": "Liga Semanal Pokemon",
+        "name": "Win ETB Dominio Delta",
         "date": "2026-12-12T17:30:00Z",
         "game": "tcg",
         "type": "Friendly Tournament",
-        "store": "SIMONV TCG STORE",
-        "address": "C. DE MADRID, 18, 28912 LEGAN\u00c9S, MADRID, SPAIN"
+        "store": "DARK RITUAL TCG",
+        "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
+    },
+    {
+        "name": "Arte 9 Pok\u00e9mon CHALLENGE",
+        "date": "2026-12-12T18:00:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "ARTE 9",
+        "address": "C/ DE FRANCISCO SILVELA, 21, SALAMANCA, 28028 MADRID, SPAIN"
     },
     {
         "name": "League - KINGDOM WARGAMES",
@@ -632,6 +544,14 @@
         "address": "C. DE BUTARQUE, 14, PUERTA B LOCAL 3, 28911 LEGAN\u00c9S, MADRID, SPAIN"
     },
     {
+        "name": "TORNEO POK\u00c9MON TCG \u2013 S\u00c1BADO 19 DE DICIEMBRE",
+        "date": "2026-12-19T12:00:00Z",
+        "game": "tcg",
+        "type": "Friendly Tournament",
+        "store": "COLLECTORAGE",
+        "address": "C. DE HERNANI, 19, TETU\u00c1N, 28020 MADRID, SPAIN"
+    },
+    {
         "name": "League - OZ JUEGOS",
         "date": "2026-12-19T15:30:00Z",
         "game": "tcg",
@@ -814,14 +734,6 @@
         "type": "Friendly Tournament",
         "store": "EL TURNO EXTRA",
         "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-    },
-    {
-        "name": "Challenge",
-        "date": "2026-12-22T18:30:00Z",
-        "game": "tcg",
-        "type": "Challenge",
-        "store": "ARTE 9",
-        "address": "C/ DE FRANCISCO SILVELA, 21, SALAMANCA, 28028 MADRID, SPAIN"
     },
     {
         "name": "League - ISEKAI",
@@ -4790,5 +4702,37 @@
         "type": "League",
         "store": "UNIVERSE TCG - SEGOVIA",
         "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "League - PADIS",
+        "date": "2027-03-12T16:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "PADIS",
+        "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
+    },
+    {
+        "name": "League - GLADIUS GAMES",
+        "date": "2027-03-12T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "GLADIUS GAMES",
+        "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
+    },
+    {
+        "name": "League - UNIVERSE TCG - SEGOVIA",
+        "date": "2027-03-12T16:30:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "UNIVERSE TCG - SEGOVIA",
+        "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+    },
+    {
+        "name": "League - ISEKAI",
+        "date": "2027-03-12T17:00:00Z",
+        "game": "tcg",
+        "type": "League",
+        "store": "ISEKAI",
+        "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
     }
 ]

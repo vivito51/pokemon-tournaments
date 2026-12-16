@@ -1,54 +1,6 @@
 {
-    "updatedAt": "2026-12-15T03:13:12.467418+00:00",
+    "updatedAt": "2026-12-16T02:49:30.411804+00:00",
     "events": [
-        {
-            "name": "League - OZ JUEGOS",
-            "date": "2026-12-15T16:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "OZ JUEGOS",
-            "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
-        },
-        {
-            "name": "League - UNIVERSE TCG - SEGOVIA",
-            "date": "2026-12-15T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "UNIVERSE TCG - SEGOVIA",
-            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-        },
-        {
-            "name": "League - EL TURNO EXTRA",
-            "date": "2026-12-15T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "EL TURNO EXTRA",
-            "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
-        },
-        {
-            "name": "League - DARK RITUAL TCG",
-            "date": "2026-12-15T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "DARK RITUAL TCG",
-            "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
-        },
-        {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
-            "date": "2026-12-15T17:30:00Z",
-            "game": "tcg",
-            "type": "Friendly Tournament",
-            "store": "EL TURNO EXTRA",
-            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-        },
-        {
-            "name": "POK\u00c9MON CHAMPIONS VGC | EL TURNO EXTRA",
-            "date": "2026-12-15T17:30:00Z",
-            "game": "vg",
-            "type": "Friendly Tournament",
-            "store": "EL TURNO EXTRA",
-            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-        },
         {
             "name": "League - ISEKAI",
             "date": "2026-12-16T16:00:00Z",
@@ -416,6 +368,14 @@
             "type": "League",
             "store": "UNIVERSE TCG - SEGOVIA",
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+        },
+        {
+            "name": "Challenge Factory Cards 19 de diciembre",
+            "date": "2026-12-19T17:00:00Z",
+            "game": "tcg",
+            "type": "Challenge",
+            "store": "FACTORY CARDS",
+            "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 61, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
             "name": "TCG League Challenge Diciembre [Isekai Alcorc\u00f3n]",
@@ -4696,6 +4656,14 @@
             "type": "League",
             "store": "DIOSES DEL CART\u00d3N",
             "address": "C. MONTEMAR, 1, 19001 GUADALAJARA, SPAIN"
+        },
+        {
+            "name": "League - UNIVERSE TCG - SEGOVIA",
+            "date": "2027-03-15T16:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "UNIVERSE TCG - SEGOVIA",
+            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         }
     ]
 }

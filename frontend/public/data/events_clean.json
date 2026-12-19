@@ -1,70 +1,6 @@
 {
-    "updatedAt": "2026-12-18T13:40:30.453832+00:00",
+    "updatedAt": "2026-12-19T12:58:42.728050+00:00",
     "events": [
-        {
-            "name": "League - PADIS",
-            "date": "2026-12-18T16:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "PADIS",
-            "address": "36 C. DE BLASCO DE GARAY, MADRID, MD 28015, ES"
-        },
-        {
-            "name": "League - UNIVERSE TCG - SEGOVIA",
-            "date": "2026-12-18T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "UNIVERSE TCG - SEGOVIA",
-            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
-        },
-        {
-            "name": "League - EL TURNO EXTRA",
-            "date": "2026-12-18T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "EL TURNO EXTRA",
-            "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
-        },
-        {
-            "name": "League - GLADIUS GAMES",
-            "date": "2026-12-18T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "GLADIUS GAMES",
-            "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
-        },
-        {
-            "name": "League - LUDOTECA MALDITA",
-            "date": "2026-12-18T16:30:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "LUDOTECA MALDITA",
-            "address": "4 C. DE VICENTE ESPINEL LOCAL DERECHO, MADRID, MD 28017, ES"
-        },
-        {
-            "name": "League - TCG BOX",
-            "date": "2026-12-18T17:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "TCG BOX",
-            "address": "C. ALCAL\u00c1, 454, BAJO DERECHA, SAN BLAS-CANILLEJAS, 28027 MADRID, SPAIN"
-        },
-        {
-            "name": "League - ISEKAI",
-            "date": "2026-12-18T17:00:00Z",
-            "game": "tcg",
-            "type": "League",
-            "store": "ISEKAI",
-            "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
-        },
-        {
-            "name": "Jornada navide\u00f1a casual",
-            "date": "2026-12-18T17:30:00Z",
-            "game": "tcg",
-            "type": "Friendly Tournament",
-            "store": "EL TURNO EXTRA",
-            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
-        },
         {
             "name": "League - EL TURNO EXTRA",
             "date": "2026-12-19T09:00:00Z",
@@ -106,14 +42,6 @@
             "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
-            "name": "CHALLENGE ALCALA COMICS DICIEMBRE",
-            "date": "2026-12-19T10:00:00Z",
-            "game": "tcg",
-            "type": "Challenge",
-            "store": "ALCALA COMICS",
-            "address": "C. RDA. ANCHA, 19, 28805 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
-        },
-        {
             "name": "League - EGO LUDO",
             "date": "2026-12-19T10:15:00Z",
             "game": "tcg",
@@ -122,12 +50,12 @@
             "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
-            "name": "LEAGUE CHALLENGE DICIEMBRE",
-            "date": "2026-12-19T11:00:00Z",
+            "name": "Metr\u00f3polis Holiday Cup - Pokemon TCG",
+            "date": "2026-12-19T10:30:00Z",
             "game": "tcg",
-            "type": "Challenge",
-            "store": "JUPITER JUEGOS MADRID NORTE",
-            "address": "2 AV. DEL DR. SEVERO OCHOA MARQUES DE LA VALDAVIA 95, ALCOBENDAS, MD 28100, ES"
+            "type": "Friendly Tournament",
+            "store": "METROPOLIS CENTER",
+            "address": "22 C. DE ANDR\u00c9S MELLADO CALLE ANDR\u00c9S MELLADO N\u00ba 22 LOCAL, MADRID, MD 28015, ES"
         },
         {
             "name": "DESAFIO LIGA DICIEMBRE",
@@ -1202,7 +1130,15 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-05T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-05T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1306,6 +1242,14 @@
             "address": "AV. DE CANILLEJAS A VIC\u00c1LVARO, 113, SAN BLAS-CANILLEJAS, 28022 MADRID, SPAIN"
         },
         {
+            "name": "League - JUEGOVIA",
+            "date": "2027-01-07T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
+        },
+        {
             "name": "League - UNIVERSE TCG - SEGOVIA",
             "date": "2027-01-07T16:30:00Z",
             "game": "tcg",
@@ -1346,7 +1290,15 @@
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-07T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-07T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1402,7 +1354,15 @@
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-08T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-08T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1578,7 +1538,15 @@
             "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-12T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-12T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1658,9 +1626,17 @@
             "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-13T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-13T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -1672,6 +1648,14 @@
             "type": "League",
             "store": "TEMPEST STORE SL",
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-01-14T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -1730,7 +1714,15 @@
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-14T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-14T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1794,7 +1786,15 @@
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-15T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-15T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -1994,9 +1994,17 @@
             "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-19T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-19T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2066,7 +2074,15 @@
             "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-20T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-20T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -2088,6 +2104,14 @@
             "type": "League",
             "store": "SOMOSJUEGOS",
             "address": "CALLE MAR DE BERING 2, C. DE LA LIBERACI\u00d3N, 1, HORTALEZA, 28033 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-01-21T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - HOBBYSHOP WARGAMES",
@@ -2138,9 +2162,17 @@
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-21T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-21T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2194,7 +2226,15 @@
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-22T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-22T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -2378,7 +2418,15 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-26T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-26T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -2450,7 +2498,15 @@
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-27T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-27T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -2472,6 +2528,14 @@
             "type": "League",
             "store": "HOBBYSHOP WARGAMES",
             "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-01-28T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -2522,9 +2586,17 @@
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-28T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-28T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2578,9 +2650,17 @@
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Jornada navide\u00f1a casual",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-29T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-29T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2610,9 +2690,17 @@
             "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de s\u00e1bado \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-01-30T10:00:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-01-30T10:00:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2770,7 +2858,15 @@
             "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-02T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-02T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -2826,12 +2922,36 @@
             "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-03T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-03T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-02-04T11:45:00Z",
             "game": "tcg",
             "type": "League",
             "store": "TEMPEST STORE SL",
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-02-04T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -2890,9 +3010,17 @@
             "address": "C. OSLO, 53, LOCAL 81, 28922 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-04T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-04T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -2928,6 +3056,22 @@
             "type": "League",
             "store": "ISEKAI",
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-05T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-05T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -3090,9 +3234,17 @@
             "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-09T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-09T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -3146,12 +3298,36 @@
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
         },
         {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-10T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-10T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-02-11T11:45:00Z",
             "game": "tcg",
             "type": "League",
             "store": "TEMPEST STORE SL",
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-02-11T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - HOBBYSHOP WARGAMES",
@@ -3202,7 +3378,15 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-11T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-11T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -3240,6 +3424,22 @@
             "type": "League",
             "store": "ISEKAI",
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-12T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-12T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - EL TURNO EXTRA",
@@ -3418,9 +3618,17 @@
             "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-16T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-16T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -3474,12 +3682,36 @@
             "address": "C. C\u00c1NOVAS DEL CASTILLO, 5, LOCAL 6, 28807 ALCAL\u00c1 DE HENARES, MADRID, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-17T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-17T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-02-18T11:45:00Z",
             "game": "tcg",
             "type": "League",
             "store": "TEMPEST STORE SL",
             "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-02-18T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - HOBBYSHOP WARGAMES",
@@ -3530,7 +3762,15 @@
             "address": "166 C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, ARANJUEZ, MD 28300, ES"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-18T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-18T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -3568,6 +3808,22 @@
             "type": "League",
             "store": "ISEKAI",
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-19T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-19T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -3714,7 +3970,15 @@
             "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de martes \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-23T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-23T17:30:00Z",
             "game": "tcg",
             "type": "Friendly Tournament",
@@ -3770,6 +4034,22 @@
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-24T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-24T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-02-25T11:45:00Z",
             "game": "tcg",
@@ -3784,6 +4064,14 @@
             "type": "League",
             "store": "HOBBYSHOP WARGAMES",
             "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-02-25T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -3818,9 +4106,17 @@
             "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
         },
         {
-            "name": "Pok\u00e9mon TCG \u00b7 Torneo casual de jueves \u2014 El Turno Extra",
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
             "date": "2027-02-25T17:30:00Z",
             "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-25T17:30:00Z",
+            "game": "vg",
             "type": "Friendly Tournament",
             "store": "EL TURNO EXTRA",
             "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
@@ -3856,6 +4152,22 @@
             "type": "League",
             "store": "ISEKAI",
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-02-26T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-02-26T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -4002,6 +4314,22 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-02T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-02T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
             "date": "2027-03-03T16:00:00Z",
             "game": "tcg",
@@ -4042,6 +4370,22 @@
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-03T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-03T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-03-04T11:45:00Z",
             "game": "tcg",
@@ -4056,6 +4400,14 @@
             "type": "League",
             "store": "HOBBYSHOP WARGAMES",
             "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-03-04T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -4090,6 +4442,22 @@
             "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-04T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-04T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - PADIS",
             "date": "2027-03-05T16:00:00Z",
             "game": "tcg",
@@ -4120,6 +4488,22 @@
             "type": "League",
             "store": "ISEKAI",
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-05T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-05T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - UNIVERSE TCG - SEGOVIA",
@@ -4258,6 +4642,22 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-09T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-09T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
             "date": "2027-03-10T16:00:00Z",
             "game": "tcg",
@@ -4298,6 +4698,22 @@
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-10T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-10T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - TEMPEST STORE SL",
             "date": "2027-03-11T11:45:00Z",
             "game": "tcg",
@@ -4312,6 +4728,14 @@
             "type": "League",
             "store": "HOBBYSHOP WARGAMES",
             "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-03-11T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
         },
         {
             "name": "League - SOMOSJUEGOS",
@@ -4346,6 +4770,22 @@
             "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-11T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-11T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - PADIS",
             "date": "2027-03-12T16:00:00Z",
             "game": "tcg",
@@ -4378,6 +4818,22 @@
             "address": "AV. TORRES BELLAS, 4, 28923 ALCORC\u00d3N, MADRID, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-12T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-12T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - UNIVERSE TCG - SEGOVIA",
             "date": "2027-03-13T09:00:00Z",
             "game": "tcg",
@@ -4392,6 +4848,22 @@
             "type": "League",
             "store": "OZ JUEGOS",
             "address": "P.\u00ba DE FUENTE LUCHA, 13, 28100 ALCOBENDAS, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-13T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-13T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         },
         {
             "name": "League - EGO LUDO",
@@ -4514,6 +4986,22 @@
             "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
         },
         {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-16T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-16T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
             "name": "League - J\u00daPITER JUEGOS ALCORC\u00d3N",
             "date": "2027-03-17T16:00:00Z",
             "game": "tcg",
@@ -4552,6 +5040,1982 @@
             "type": "League",
             "store": "JUPITER MADRID NORTE",
             "address": "95 C. DEL MARQU\u00c9S DE LA VALDAVIA LOCAL 2, ALCOBENDAS, MD 28100, ES"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-17T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-17T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "League - TEMPEST STORE SL",
+            "date": "2027-03-18T11:45:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "TEMPEST STORE SL",
+            "address": "C. DE TIMOTEO DOMINGO, 17, CDAD. LINEAL, 28017 MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-03-18T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
+        },
+        {
+            "name": "League - HOBBYSHOP WARGAMES",
+            "date": "2027-03-18T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "HOBBYSHOP WARGAMES",
+            "address": "18 C. DE TALAMANCA, ALCAL\u00c1 DE HENARES, MD 28807, ES"
+        },
+        {
+            "name": "League - SOMOSJUEGOS",
+            "date": "2027-03-18T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "SOMOSJUEGOS",
+            "address": "CALLE MAR DE BERING 2, C. DE LA LIBERACI\u00d3N, 1, HORTALEZA, 28033 MADRID, SPAIN"
+        },
+        {
+            "name": "League - METROPOLIS CENTER",
+            "date": "2027-03-18T16:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "METROPOLIS CENTER",
+            "address": "22 C. DE ANDR\u00c9S MELLADO, MADRID, MD 28015, ES"
+        },
+        {
+            "name": "League - UNIVERSE TCG - SEGOVIA",
+            "date": "2027-03-18T16:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "UNIVERSE TCG - SEGOVIA",
+            "address": "C. CERVANTES, 11, 40001 SEGOVIA, SPAIN"
+        },
+        {
+            "name": "League - DARK RITUAL TCG",
+            "date": "2027-03-18T16:30:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "DARK RITUAL TCG",
+            "address": "C. DE LA CA\u00d1ADA REAL DE TOLEDO, 16, 28320 PINTO, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-18T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-18T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-19T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-19T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-23T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-23T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-24T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-24T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-03-25T16:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-25T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-25T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-26T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-26T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-27T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-27T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-30T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-30T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-03-31T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-03-31T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "League - JUEGOVIA",
+            "date": "2027-04-01T15:00:00Z",
+            "game": "tcg",
+            "type": "League",
+            "store": "JUEGOVIA",
+            "address": "TR.\u00aa URUGUAY, 6, LOCAL 2, 45004 TOLEDO, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-01T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-01T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-02T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-02T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-03T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-03T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-06T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-06T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-07T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-07T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-08T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-08T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-09T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-09T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-10T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-10T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-13T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-13T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-14T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-14T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-15T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-15T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-16T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-16T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-17T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-17T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-20T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-20T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-21T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-21T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-22T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-22T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-23T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-23T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-24T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-24T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-27T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-27T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-28T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-28T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-29T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-29T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-04-30T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-04-30T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-01T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-01T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-04T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-04T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-05T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-05T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-06T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-06T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-07T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-07T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-08T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-08T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-11T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-11T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-12T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-12T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-13T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-13T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-14T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-14T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-15T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-15T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-18T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-18T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-19T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-19T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-20T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-20T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-21T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-21T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-22T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-22T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-25T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-25T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-26T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-26T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-27T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-27T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-28T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-28T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-05-29T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-05-29T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-01T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-01T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-02T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-02T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-03T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-03T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-04T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-04T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-05T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-05T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-08T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-08T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-09T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-09T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-10T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-10T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-11T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-11T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-12T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-12T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-15T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-15T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-16T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-16T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-17T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-17T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-18T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-18T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-19T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-19T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-22T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-22T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-23T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-23T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-24T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-24T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-25T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-25T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-26T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-26T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-29T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-29T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-06-30T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-06-30T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-01T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-01T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-02T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-02T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-03T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-03T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-06T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-06T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-07T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-07T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-08T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-08T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-09T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-09T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-10T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-10T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-13T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-13T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-14T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-14T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-15T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-15T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-16T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-16T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-17T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-17T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-20T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-20T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-21T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-21T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-22T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-22T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-23T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-23T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-24T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-24T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-27T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-27T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-28T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-28T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-29T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-29T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-30T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-30T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-07-31T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-07-31T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-03T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-03T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-04T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-04T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-05T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-05T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-06T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-06T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-07T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-07T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-10T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-10T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-11T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-11T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-12T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-12T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-13T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-13T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-14T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-14T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-17T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-17T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-18T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-18T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-19T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-19T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-20T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-20T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-21T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-21T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-24T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-24T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-25T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-25T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-26T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-26T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-27T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-27T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-28T10:00:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-28T10:00:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon Champions \u00b7 El Turno Extra",
+            "date": "2027-08-31T17:30:00Z",
+            "game": "vg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
+        },
+        {
+            "name": "Pok\u00e9mon TCG + Picking \u00b7 El Turno Extra",
+            "date": "2027-08-31T17:30:00Z",
+            "game": "tcg",
+            "type": "Friendly Tournament",
+            "store": "EL TURNO EXTRA",
+            "address": "C. DEL CAPIT\u00c1N ANGOSTO G\u00d3MEZ CASTRILL\u00d3N, 166, 28300 ARANJUEZ, MADRID, SPAIN"
         }
     ]
 }
